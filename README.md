@@ -41,7 +41,19 @@ Independent development across product design, mobile UI implementation, feature
 
 ## Product screenshots
 
-A curated gallery of current product screens is being prepared for this portfolio.
+Real screens from Athar's current interface, highlighting Arabic RTL navigation and the green-and-gold design system.
+
+| Home dashboard | Feature dashboard | Quran library |
+| :---: | :---: | :---: |
+| <img src="home.jpg" width="220" alt="Daily dashboard and verse of the day"> | <img src="feature-dashboard.jpg" width="220" alt="Feature shortcuts and prayer countdown"> | <img src="quran-library.jpg" width="220" alt="Surah library, search and reading progress"> |
+
+| Quran reader | Audio player | Digital tasbih |
+| :---: | :---: | :---: |
+| <img src="quran-reader.jpg" width="220" alt="Arabic Quran reading interface"> | <img src="audio-player.jpg" width="220" alt="Reciter selection and playback controls"> | <img src="tasbih.jpg" width="220" alt="Manual and automatic remembrance counter"> |
+
+| Community and shared goals |
+| :---: |
+| <img src="community.jpg" width="220" alt="Group creation, weekly goals and invitation codes"> |
 
 ## Intellectual property
 
